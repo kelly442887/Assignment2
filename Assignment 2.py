@@ -1,9 +1,9 @@
-# # Create a list of student names
-# students = ["John", "Mary", "Peter", "Grace", "James"]
+# Create a list of student names
+students = ["John", "Mary", "Peter", "Grace", "James"]
 
-# # Use a for loop to print each student name
-# for name in students:
-#     print(name)
+# Use a for loop to print each student name
+for name in students:
+    print(name)
 
 
 # Start with a balance of N0
