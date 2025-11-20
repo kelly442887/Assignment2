@@ -12,7 +12,7 @@ balance = 0
 # Create an infinite loop for the banking system
 while True:
     # Display menu options
-    print("\n--- ABILITY BANK ---")
+    print("\n--- KELLY BANK ---")
     print("1. Check Balance")
     print("2. Deposit Money")
     print("3. Withdraw Money")
