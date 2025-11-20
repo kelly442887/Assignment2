@@ -1,5 +1,5 @@
 # Create a list of student names
-students = ["John", "Mary", "Peter", "Grace", "James"]
+students = ["Kelly", "Mary", "Peter", "Grace", "James"]
 
 # Use a for loop to print each student name
 for name in students:
